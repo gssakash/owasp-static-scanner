@@ -45,6 +45,10 @@ SENSITIVE_DATA_LOGGING_PATTERN = re.compile(r'(print|logging\.(info|debug|warnin
 
 # A06: Vulnerable and Outdated Components (Simulated Check)
 # Key: package name, Value: First SAFE version (anything < this version is vulnerable)
+
+
+##TODO: IMPLEMENT THE SAFE PACKAGES LIST FROM Google's safe package list through a GRPC CALL with API KEY
+## SOURCE : https://cloud.google.com/assured-open-source-software/docs/supported-packages#python
 VULNERABLE_PACKAGES = {
     "requests": "2.29.0",
     "jinja2": "3.1.2",
