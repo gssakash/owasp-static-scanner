@@ -18,12 +18,12 @@ For educational use only — not a replacement for professional SAST tools.
 
 ## Setup (Poetry)
 
-``
+```
 pip install poetry
 cd owasp-static-scanner
 poetry install
 poetry shell
-``
+```
 
 
 ## Usage
