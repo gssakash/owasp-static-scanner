@@ -1,0 +1,16 @@
+[tool.poetry]
+name = "owasp-static-scanner"
+version = "0.1.0"
+description = "A rudimentary static code analysis tool for checking Python files against a subset of OWASP Top 10 risks."
+author = ["Akash GSS"]
+license = "MIT"
+readme = "README.md"
+packages = [{include = "scanner_tool"}]
+
+[tool.poetry.dependencies]
+python = "^3.9"
+packaging = "^21.3" # Added dependency required by owasp_checker.py for version parsing
+
+[build-system]
+requires = ["poetry-core"]
+build-backend = "poetry.core.masonry.api"
