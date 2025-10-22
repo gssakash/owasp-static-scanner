@@ -3,6 +3,10 @@
 A simple regex-based static analysis tool to identify potential OWASP Top 10 (2021) issues in Python code.  
 For educational use only — not a replacement for professional SAST tools.
 
+# Download this on PyPI
+
+``pip install owasp-static-scanner``
+
 ## Implemented OWASP Checks
 
 | Code | Title | Description |
